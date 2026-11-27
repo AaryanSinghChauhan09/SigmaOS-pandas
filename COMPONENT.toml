@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-pandas"
+version = "0.1.0"
+category = "etl"
+description = "SigmaOS Pandas — tabular data manipulation & analysis"
