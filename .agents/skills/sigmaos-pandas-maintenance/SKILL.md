@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pandas-maintenance
-description: Maintain SigmaOS-pandas (system): SigmaOS Pandas — tabular data manipulation & analysis
+description: "Maintain SigmaOS-pandas (system): SigmaOS Pandas — tabular data manipulation & analysis"
 ---
 
 # SigmaOS-pandas Maintenance & Parity Skill
