@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-pandas"
 version = "0.1.0"
-category = "etl"
+category = "Applications"
 description = "SigmaOS Pandas — tabular data manipulation & analysis"
 language = "rust"
 license = "GPL-3.0-or-later"
